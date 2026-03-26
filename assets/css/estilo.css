@@ -1,3 +1,4 @@
+@import url("cabecalho.css");
 @import url("cartao.css");
 
 * {
@@ -23,7 +24,7 @@ header {
   background-color: #252323;
   color: #ccc;
   height: 2rem;
-  padding: 0.5rem;
+  padding: 1rem;
   display: flex;
   /* justify-content: center; */
   align-content: center;
@@ -60,4 +61,6 @@ footer {
   /* justify-content: center; */
   align-content: center;
   align-items: center;
+}
+
 }

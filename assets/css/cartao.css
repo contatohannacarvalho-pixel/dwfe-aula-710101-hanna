@@ -37,8 +37,8 @@
 }
 
 .botao-do-cartao {
-    background-color: blue;
-    color: #bbb;
+    background-color: #FF073A;
+    color: black !important;
     text-align: center;
     padding: .3rem;
     text-decoration: none;
@@ -47,6 +47,11 @@
 }
 
 .botao-do-cartao:hover { 
-    background-color: #33339e;
+    background-color: #bbb;
     color: white;
+
 }
+
+
+
+
